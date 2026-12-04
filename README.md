@@ -1,3 +1,12 @@
+# Alternate solutions available:
+Since I first wrote these configs for UTM 3, things have shifted quite substantially.  UTM now provides pre-configured support for some of these configurations, and new products are available that provide even better support:
+
+- https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/ lets you automatically run x86-64 OS X/macOS from OS X 10.4 through macOS 11 with graphics acceleration.
+- https://github.com/dadanobel/ptolemy/ does the same thing for PowerPC OS X 10.4 and 10.5, including dual G4 CPU emulation for 10.5.
+- https://github.com/ksherlock/ample/ - MAME front-end (custom MAME build included) for Apple I, ][, IIgs and /// and 68k Macs that runs System 0.85 on a Mac 128k through Mac OS 8.1 on a Quadra.
+
+Things are a bit chaotic right now, with everyone using LLMs to create their own custom solutions covering all sorts of combinations of machines and features.  I'm going to hold off making updates here until the dust settles a bit -- I fully expect UTM to incorporate some of the features people have been adding to QEMU and Apple Virtualizer variants, including 68020 and 68030 machine support, full AltiVec support, GPU passthrough support, etc.
+
 # utmconfigs
 Config files for booting Mac OS on UTM emulator for macOS (possibly for iPadOS as well).
 
